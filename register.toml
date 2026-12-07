@@ -47,7 +47,7 @@
 # 重い項目ほど証言の側にあります。初稿の出所も、原典を読んでいないことも、
 # 英訳の道具も、著者が言わなければ存在しなかったのと同じです（ST-003）。
 #
-# 113 件のうち 48 件は再構成です。2025年10月から2026年8月までの
+# 114 件のうち 49 件は再構成です。2025年10月から2026年8月までの
 # 出来事は、起きた時点では記録していません。道筋を主張するなら、
 # どこまでが同時記録でどこからが記憶なのかを先に書いておく必要があります。
 
@@ -1839,6 +1839,21 @@ basis = "再構成"
 verifiable = "紙面"
 
 # ============================================================ いま立っているもの
+
+[[entry]]
+id = "SC-047"
+status = "open"
+title = "公開した三篇の原稿を、どのリポジトリにも置いていませんでした"
+where = "目録（researcher-profile の catalog.json）の三篇。Celibacy, Attachment, and the Non-Reproducing Individual（SSRN）、Repeated Games through a Cyclic Operator（Figshare）、「30歳魔法使い」都市伝説の構造分析（Zenodo）"
+claimed = "2026-12-07 に、Claude は、原稿がリポジトリに無いのは Celibacy, Attachment, and the Non-Reproducing Individual の一篇だけだと答えました"
+problem = "Celibacy, Attachment, and the Non-Reproducing Individual の原稿と PDF は、2026-11-18 に Claude が作業の環境で作りました。SSRN に出したあと、どのリポジトリにもコミットしていません。作業の環境は回が終わると消え、原稿と PDF も一緒に消えました。2026-12-07 に、PhilArchive への登録のために PDF が要ったとき、Claude は出せませんでした。探し直すと、ほかの二篇も原稿がリポジトリにありませんでした。Repeated Games through a Cyclic Operator は Figshare に凍結した版で、trinity-operator には保守しているノートの頁と台本しかありません。「30歳魔法使い」都市伝説の構造分析は、リポジトリを持ちません。一篇だけだという答えは、探し終える前の答えでした。三篇とも、配っている版は公開先にあります"
+why_open = "三篇の原稿をリポジトリに戻す道は、公開先が配っている版を取ってくることだけです。SSRN・Zenodo・Figshare の頁は、作業の環境から取っていません。2026-12-07 に SSRN から一度取ろうとして、作業の環境の安全判定に止められました。原稿が戻るまで、この項目は閉じません"
+evidence = "https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/verification/manuscripts.json"
+found_by = "Claude（2026-12-07 に、PhilArchive への登録のために PDF を探したとき）"
+occurred = "2026-10-03"
+recorded = "2026-12-07"
+basis = "再構成"
+verifiable = "紙面"
 
 [[entry]]
 id = "ST-001"

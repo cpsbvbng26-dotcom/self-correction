@@ -1,4 +1,4 @@
-# 登録簿：未解決（7 件）
+# 登録簿：未解決（8 件）
 
 このファイルは `register.toml` からの生成物です。手で編集しません。
 （`python3 build.py` で作り直す）
@@ -82,6 +82,19 @@
 - **起きた** —— 2026-09-08
 - **書いた** —— 2026-09-08
 - **記録の性質** —— 同時
+- **誰が確かめられるか** —— 紙面
+
+### SC-047 —— 公開した三篇の原稿を、どのリポジトリにも置いていませんでした
+
+- **どこ** —— 目録（researcher-profile の catalog.json）の三篇。Celibacy, Attachment, and the Non-Reproducing Individual（SSRN）、Repeated Games through a Cyclic Operator（Figshare）、「30歳魔法使い」都市伝説の構造分析（Zenodo）
+- **述べていたこと** —— 2026-12-07 に、Claude は、原稿がリポジトリに無いのは Celibacy, Attachment, and the Non-Reproducing Individual の一篇だけだと答えました
+- **何が問題か** —— Celibacy, Attachment, and the Non-Reproducing Individual の原稿と PDF は、2026-11-18 に Claude が作業の環境で作りました。SSRN に出したあと、どのリポジトリにもコミットしていません。作業の環境は回が終わると消え、原稿と PDF も一緒に消えました。2026-12-07 に、PhilArchive への登録のために PDF が要ったとき、Claude は出せませんでした。探し直すと、ほかの二篇も原稿がリポジトリにありませんでした。Repeated Games through a Cyclic Operator は Figshare に凍結した版で、trinity-operator には保守しているノートの頁と台本しかありません。「30歳魔法使い」都市伝説の構造分析は、リポジトリを持ちません。一篇だけだという答えは、探し終える前の答えでした。三篇とも、配っている版は公開先にあります
+- **なぜ未解決か** —— 三篇の原稿をリポジトリに戻す道は、公開先が配っている版を取ってくることだけです。SSRN・Zenodo・Figshare の頁は、作業の環境から取っていません。2026-12-07 に SSRN から一度取ろうとして、作業の環境の安全判定に止められました。原稿が戻るまで、この項目は閉じません
+- **見つけたのは** —— Claude（2026-12-07 に、PhilArchive への登録のために PDF を探したとき）
+- **証拠** —— <https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/verification/manuscripts.json>
+- **起きた** —— 2026-10-03
+- **書いた** —— 2026-12-07
+- **記録の性質** —— 再構成
 - **誰が確かめられるか** —— 紙面
 
 ### ST-002 —— この登録簿は、価値については何も言いません
