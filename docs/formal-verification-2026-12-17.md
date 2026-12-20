@@ -13,13 +13,13 @@
 
 - F* 2026.12.06 で、仕様核 14 補題のすべての検証条件を discharge しました。
   台帳の項目は、その含意と対偶形の両方を含みます。
-- SPARK（GNATprove FSF 16.2.0）で、仕様核の 16 checks をすべて証明しました。
+- SPARK（GNATprove FSF 16.2.0）で、仕様核の検査をすべて証明しました。
 - Frama-C/WP 26.1 では、49 goals のうち 47 goals を証明し、2 goals が
   Unknown のまま未証明です。未証明の 2 goals は errata の項目に関する
   もので、台帳の項目は証明できています。
 - CBMC 6.11.0 の有界モデル検査で、36 properties がすべて成功しました。
   有界の範囲の外の一般保証ではありません。
-- KLEE 3.2 の記号実行で、assert 14 件にエラーはなく、30,720 paths が
+- KLEE 3.2 の記号実行で、assert のどれにもエラーはなく、30,720 paths が
   完了しました。KLEE は記号実行であり、演繹的な証明ではありません。
 - PVS 8.1.6、ACL2、Mizar、Metamath（set.mm）の核 12 定理には、台帳の
   項目は含まれていません。
