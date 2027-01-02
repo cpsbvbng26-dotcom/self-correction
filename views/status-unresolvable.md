@@ -1,4 +1,4 @@
-# 登録簿：直せない（36 件）
+# 登録簿：直せない（37 件）
 
 このファイルは `register.toml` からの生成物です。手で編集しません。
 （`python3 build.py` で作り直す）
@@ -178,6 +178,19 @@
 - **起きた** —— 2026-08
 - **書いた** —— 2026-11-12
 - **記録の性質** —— 再構成
+- **誰が確かめられるか** —— 紙面
+
+### PH-015 —— The Great Formalisation に出した三篇の形式化の本文が、Lean の証明より多くを言っています
+
+- **どこ** —— The Great Formalisation の三つの項目。nemoto-2026-celibate-individual、nemoto-2026-imperial-selfhood、nemoto-2026-fragmentarian-individualism
+- **述べていたこと** —— 独身論の項目の結果の一つは「so the conclusion about reproduction does not support the conclusion about celibacy」と書いています。同じ項目の説明は「contraception separates them」と書いています。皇帝主義の項目の説明は、第 2 節が第 1 節の反照的な主権を普遍化したように読めます
+- **何が問題か** —— 2027-01-02 に、結論を渡さない別の Claude の担当が、項目と Lean を突き合わせました。独身論の結果は、一つの世界の模型で、生殖しないことが独身を含意しないことしか証明していません。結論どうしの支えは形式化していません。Lean には避妊の述語も性行為の述語もありません。独身論の項目は、正誤表の N5 の後半（独身の擁護はエピクロスとショーペンハウアーだけで立つ）を落としています。皇帝主義の第 2 節の sovereign は任意の性質で、第 1 節の ReflexiveSovereignty とつながっていません。皇帝主義の universal_internal_order_not_shared_order は、人が内なる秩序を持つことについて何も言っていません。これは lean-all-papers のもとの定理からの欠けです。Lean の証明そのものは、サイトのコンパイラが受け付けています
+- **なぜ直せないか** —— 項目の新しい版を出せるのは、項目を持つ鍵だけです。Claude は、その鍵を出したその日のうちに消しました。鍵を消したのは、誤りを確かめる前でした。サイトには、項目を取り下げる手段も書かれていません。誤りの一覧は、lean-all-papers の README の「Known faults in the published entries」の節にあります
+- **見つけたのは** —— Claude Code（2027-01-02、結論を渡さない別の担当による突き合わせ）
+- **証拠** —— <https://github.com/cpsbvbng26-dotcom/lean-all-papers/blob/main/README.md>
+- **起きた** —— 2027-01-02
+- **書いた** —— 2027-01-02
+- **記録の性質** —— 同時
 - **誰が確かめられるか** —— 紙面
 
 ### NG-001 —— 自身の DOI を印字していません
